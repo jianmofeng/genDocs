@@ -1,0 +1,12 @@
+# 核心依赖
+aiohttp
+spacy
+pyyaml
+
+# 可选依赖
+pytest  # 测试
+black  # 代码格式化
+
+# 模型依赖
+# 安装方法: python -m spacy download en_core_web_sm
+# 安装方法: python -m spacy download zh_core_web_sm

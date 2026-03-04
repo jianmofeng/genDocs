@@ -1,0 +1,19 @@
+{
+  "qingyun_town": {
+    "id": "loc_001",
+    "name": "青云镇",
+    "type": "town",
+    "attributes": {
+      "size": "small",
+      "climate": "temperate",
+      "features": [
+        "背靠迷雾山脉",
+        "盛产青铁矿"
+      ]
+    },
+    "connections": [
+      "lin_family_compound",
+      "lin_family_mine"
+    ]
+  }
+}

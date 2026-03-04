@@ -1,0 +1,44 @@
+{
+  "protagonist": {
+    "id": "lin_feng",
+    "name": "林风",
+    "type": "main",
+    "attributes": {
+      "age": 16,
+      "appearance": "黑发瘦削，左眼有疤",
+      "personality": [
+        "坚韧",
+        "隐忍",
+        "对妖兽有共情"
+      ],
+      "secrets": [
+        "能听懂兽语",
+        "御兽宗遗孤"
+      ],
+      "goals": [
+        "获得自由",
+        "弄清身世"
+      ]
+    },
+    "abilities": {
+      "soul_contract": {
+        "level": 0,
+        "description": "可与妖兽建立灵魂契约",
+        "limitations": [
+          "没有上限",
+          "超过3只死亡同生共死反噬"
+        ]
+      }
+    },
+    "relationships": {
+      "lin_yuan": "仇恨",
+      "ying": "未知"
+    },
+    "inventory": [],
+    "status_changes": {
+      "emotion": "",
+      "action": "整"
+    },
+    "last_updated": "2026-03-02T18:12:06.493622"
+  }
+}

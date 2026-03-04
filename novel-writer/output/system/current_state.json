@@ -1,0 +1,392 @@
+{
+  "initial_data": {
+    "meta": {
+      "title": "万兽纪元",
+      "author": "AI写作系统",
+      "core_concept": "无法修炼灵气的少年通过灵魂契约驾驭妖兽",
+      "total_volumes": 8,
+      "total_chapters": 200,
+      "target_wordcount": 500000,
+      "genre": "东方玄幻",
+      "audience": "青少年",
+      "style_guide": "热血、细腻、快节奏"
+    },
+    "plot_outline": {
+      "volume_1": {
+        "title": "哑奴与狼王",
+        "chapters": [
+          {
+            "id": 1,
+            "title": "哑奴",
+            "goal": "展现林风在青云镇林家为奴的悲惨处境...",
+            "key_scene": "林家大院，清晨劳作；后院兽栏...",
+            "key_characters": [
+              "林风",
+              "林元",
+              "幼年风狐"
+            ],
+            "key_locations": [
+              "林家大院",
+              "兽栏",
+              "主厅"
+            ],
+            "target_wordcount": 2200,
+            "mood": "压抑",
+            "pacing": "中速"
+          },
+          {
+            "id": 2,
+            "title": "灵契初现",
+            "goal": "林风与幼年风狐建立初步联系，展现他能与妖兽沟通的能力",
+            "key_scene": "破屋夜晚，林风尝试与风狐沟通；清晨喂食场景",
+            "key_characters": [
+              "林风",
+              "幼年风狐"
+            ],
+            "key_locations": [
+              "林风的破屋",
+              "兽栏"
+            ],
+            "target_wordcount": 2200,
+            "mood": "希望",
+            "pacing": "中速"
+          },
+          {
+            "id": 3,
+            "title": "危机降临",
+            "goal": "林浩发现风狐被林风救治，引发冲突",
+            "key_scene": "林浩发现风狐伤口被处理；林元告密；林风被惩罚",
+            "key_characters": [
+              "林风",
+              "林浩",
+              "林元",
+              "幼年风狐"
+            ],
+            "key_locations": [
+              "兽栏",
+              "林家大院",
+              "柴房"
+            ],
+            "target_wordcount": 2200,
+            "mood": "危机",
+            "pacing": "快速"
+          },
+          {
+            "id": 4,
+            "title": "灵魂共鸣",
+            "goal": "林风在危机中觉醒灵魂契约能力，与风狐建立初步契约",
+            "key_scene": "柴房禁闭；风狐冒险相救；契约仪式",
+            "key_characters": [
+              "林风",
+              "幼年风狐",
+              "林元"
+            ],
+            "key_locations": [
+              "柴房",
+              "林家后院"
+            ],
+            "target_wordcount": 2200,
+            "mood": "爆发",
+            "pacing": "快速"
+          },
+          {
+            "id": 5,
+            "title": "名字的意义",
+            "goal": "林风为风狐命名，加深两者之间的联系",
+            "key_scene": "破屋中与风狐互动；回忆母亲教导；风狐展示新能力",
+            "key_characters": [
+              "林风",
+              "幼年风狐"
+            ],
+            "key_locations": [
+              "林风的破屋"
+            ],
+            "target_wordcount": 2200,
+            "mood": "温暖",
+            "pacing": "中速"
+          },
+          {
+            "id": 6,
+            "title": "身世线索",
+            "goal": "林风发现与自己身世相关的线索，开始怀疑家族的判决",
+            "key_scene": "整理破屋时发现母亲的旧物；风狐引导发现秘密；回忆父母失踪前的异常",
+            "key_characters": [
+              "林风",
+              "幼年风狐"
+            ],
+            "key_locations": [
+              "林风的破屋",
+              "后院老槐树"
+            ],
+            "target_wordcount": 2200,
+            "mood": "疑惑",
+            "pacing": "中速"
+          },
+          {
+            "id": 7,
+            "title": "试探与发现",
+            "goal": "林风开始试探林家关于父母的秘密，同时展现契约带来的能力提升",
+            "key_scene": "与林家族人交谈；风狐预警危险；林风展示初步的御兽能力",
+            "key_characters": [
+              "林风",
+              "幼年风狐",
+              "林家族人"
+            ],
+            "key_locations": [
+              "林家大院",
+              "镇外小路"
+            ],
+            "target_wordcount": 2200,
+            "mood": "紧张",
+            "pacing": "中速"
+          },
+          {
+            "id": 8,
+            "title": "危机升级",
+            "goal": "林浩发现林风的异常，设计陷害他，导致冲突升级",
+            "key_scene": "林浩设计陷阱；林风被诬陷；家族会议审判",
+            "key_characters": [
+              "林风",
+              "林浩",
+              "林元",
+              "幼年风狐",
+              "林家长老"
+            ],
+            "key_locations": [
+              "林家主厅",
+              "家族祠堂"
+            ],
+            "target_wordcount": 2200,
+            "mood": "压抑",
+            "pacing": "快速"
+          },
+          {
+            "id": 9,
+            "title": "觉醒与反抗",
+            "goal": "林风在危机中彻底觉醒灵魂契约能力，反抗林家的压迫",
+            "key_scene": "祠堂审判；风狐爆发；林风展示真正的御兽能力；与林家冲突",
+            "key_characters": [
+              "林风",
+              "幼年风狐",
+              "林浩",
+              "林家长老"
+            ],
+            "key_locations": [
+              "家族祠堂",
+              "林家大院"
+            ],
+            "target_wordcount": 2200,
+            "mood": "爆发",
+            "pacing": "快速"
+          },
+          {
+            "id": 10,
+            "title": "踏上征程",
+            "goal": "林风决定离开林家，踏上寻找身世真相的旅程",
+            "key_scene": "与风狐的告别；留下线索；离开青云镇；展望未来",
+            "key_characters": [
+              "林风",
+              "幼年风狐"
+            ],
+            "key_locations": [
+              "青云镇出口",
+              "迷雾山脉入口"
+            ],
+            "target_wordcount": 2200,
+            "mood": "决意",
+            "pacing": "中速"
+          }
+        ],
+        "wordcount_target": 62500,
+        "emotional_arc": "压抑→希望→爆发→危机→决意"
+      }
+    },
+    "characters": {
+      "protagonist": {
+        "id": "lin_feng",
+        "name": "林风",
+        "type": "main",
+        "attributes": {
+          "age": 16,
+          "appearance": "黑发瘦削，左眼有疤",
+          "personality": [
+            "坚韧",
+            "隐忍",
+            "对妖兽有共情"
+          ],
+          "secrets": [
+            "能听懂兽语",
+            "御兽宗遗孤"
+          ],
+          "goals": [
+            "获得自由",
+            "弄清身世"
+          ]
+        },
+        "abilities": {
+          "soul_contract": {
+            "level": 0,
+            "description": "可与妖兽建立灵魂契约",
+            "limitations": [
+              "上限3只",
+              "同生共死反噬"
+            ]
+          }
+        },
+        "relationships": {
+          "lin_yuan": "仇恨",
+          "ying": "未知"
+        },
+        "inventory": [],
+        "status_changes": {
+          "emotion": "",
+          "action": "整"
+        },
+        "last_updated": "2026-03-02T18:12:06.493622"
+      }
+    },
+    "world": {
+      "locations": {
+        "qingyun_town": {
+          "id": "loc_001",
+          "name": "青云镇",
+          "type": "town",
+          "attributes": {
+            "size": "small",
+            "climate": "temperate",
+            "features": [
+              "背靠迷雾山脉",
+              "盛产青铁矿"
+            ]
+          },
+          "connections": [
+            "lin_family_compound",
+            "lin_family_mine"
+          ]
+        }
+      },
+      "power_systems": {
+        "traditional_cultivation": {
+          "levels": [
+            {
+              "id": 1,
+              "name": "凝气一重",
+              "description": "感应灵气..."
+            }
+          ]
+        }
+      },
+      "factions": {
+        "lin_family": {
+          "id": "fac_001",
+          "name": "青云林家",
+          "strength": "local_dominant",
+          "attitude_to_protagonist": "hostile"
+        }
+      }
+    },
+    "templates": {
+      "chapter_generation": {
+        "system_prompt": "你是一名专业的玄幻小说作家...",
+        "user_template": "## 章节写作指令\n\n**故事标题**：{title}\n...",
+        "variables": [
+          "title",
+          "current_position",
+          "chapter_goal",
+          "relevant_facts",
+          "recent_context",
+          "requirements"
+        ]
+      }
+    }
+  },
+  "current_volume": 1,
+  "current_chapter": 9,
+  "knowledge_base": {
+    "characters": {
+      "protagonist": {
+        "id": "lin_feng",
+        "name": "林风",
+        "type": "main",
+        "attributes": {
+          "age": 16,
+          "appearance": "黑发瘦削，左眼有疤",
+          "personality": [
+            "坚韧",
+            "隐忍",
+            "对妖兽有共情"
+          ],
+          "secrets": [
+            "能听懂兽语",
+            "御兽宗遗孤"
+          ],
+          "goals": [
+            "获得自由",
+            "弄清身世"
+          ]
+        },
+        "abilities": {
+          "soul_contract": {
+            "level": 0,
+            "description": "可与妖兽建立灵魂契约",
+            "limitations": [
+              "上限3只",
+              "同生共死反噬"
+            ]
+          }
+        },
+        "relationships": {
+          "lin_yuan": "仇恨",
+          "ying": "未知"
+        },
+        "inventory": [],
+        "status_changes": {
+          "emotion": "",
+          "action": "整"
+        },
+        "last_updated": "2026-03-02T18:12:06.493622"
+      }
+    },
+    "locations": {
+      "qingyun_town": {
+        "id": "loc_001",
+        "name": "青云镇",
+        "type": "town",
+        "attributes": {
+          "size": "small",
+          "climate": "temperate",
+          "features": [
+            "背靠迷雾山脉",
+            "盛产青铁矿"
+          ]
+        },
+        "connections": [
+          "lin_family_compound",
+          "lin_family_mine"
+        ]
+      }
+    },
+    "items": {},
+    "factions": {
+      "lin_family": {
+        "id": "fac_001",
+        "name": "青云林家",
+        "strength": "local_dominant",
+        "attitude_to_protagonist": "hostile"
+      }
+    },
+    "events": {}
+  },
+  "token_usage": {
+    "total_prompt_tokens": 0,
+    "total_completion_tokens": 0,
+    "total_tokens": 0,
+    "cost_estimate": 0.0
+  },
+  "metadata": {
+    "last_updated": "2026-03-02T18:13:20.232720",
+    "current_volume": 1,
+    "current_chapter": 9,
+    "total_chapters_generated": 9
+  }
+}

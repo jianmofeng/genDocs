@@ -1,0 +1,42 @@
+# 系统配置
+settings:
+  # 输出目录
+  output_dir: "./output"
+  
+  # 检查点设置
+  checkpoint_frequency: 5  # 每5章创建一个检查点
+  
+  # 生成设置
+  max_retries: 3  # API重试次数
+  timeout: 300  # API超时时间（秒）
+  
+  # 内容设置
+  chapter_wordcount_min: 2000
+  chapter_wordcount_max: 3000
+  
+  # 日志设置
+  log_level: "info"
+
+# AI模型配置
+ai:
+  provider: "deepseek"
+  api_key: "sk-ea2d49c6650b49cf90a740e195fa3b0c"
+  model: "deepseek-chat"
+  temperature: 0.7
+  top_p: 0.9
+  max_tokens: 4096
+
+# 模板配置
+templates:
+  chapter_generation: "./templates/chapter_generation.txt"
+  summary_generation: "./templates/summary_generation.txt"
+
+# 知识库配置
+knowledge_base:
+  use_sqlite: true
+  db_path: "./knowledge_base.db"
+  
+# 解析器配置
+parser:
+  use_spacy: true
+  language: "zh"  # zh 或 en

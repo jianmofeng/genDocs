@@ -1,0 +1,73 @@
+{
+  "protagonist": {
+    "id": "lin_feng",
+    "name": "林风",
+    "type": "main",
+    "attributes": {
+      "age": 16,
+      "appearance": "黑发瘦削，左眼有疤",
+      "personality": [
+        "坚韧",
+        "隐忍",
+        "对妖兽有共情"
+      ],
+      "secrets": [
+        "能听懂兽语",
+        "御兽宗遗孤"
+      ],
+      "goals": [
+        "获得自由",
+        "弄清身世"
+      ]
+    },
+    "abilities": {
+      "soul_contract": {
+        "level": 0,
+        "description": "可与妖兽建立灵魂契约",
+        "limitations": [
+          "上限3只",
+          "同生共死反噬"
+        ]
+      }
+    },
+    "relationships": {
+      "lin_yuan": "仇恨",
+      "qinglan": "契约伙伴"
+    },
+    "inventory": [],
+    "status_changes": {
+      "emotion": ""
+    },
+    "last_updated": "2026-03-02T18:29:41.829716"
+  },
+  "contract_beast": {
+    "id": "qinglan",
+    "name": "青岚",
+    "type": "beast",
+    "species": "风狐",
+    "attributes": {
+      "age": "幼年",
+      "appearance": "银灰色皮毛，琥珀色眼睛，背上有淡金色纹路",
+      "personality": [
+        "警惕",
+        "忠诚",
+        "灵性高"
+      ],
+      "abilities": [
+        "风元素掌控",
+        "预警危险",
+        "灵魂共鸣"
+      ]
+    },
+    "origin": "迷雾山脉",
+    "status": "与林风建立灵魂契约",
+    "goals": [
+      "获得自由",
+      "帮助林风"
+    ],
+    "status_changes": {
+      "action": "在"
+    },
+    "last_updated": "2026-03-02T18:29:41.830902"
+  }
+}
